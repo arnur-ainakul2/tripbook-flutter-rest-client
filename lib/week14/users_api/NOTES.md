@@ -332,7 +332,7 @@ phone is still the box that cannot be ticked from this machine.
 ### GitHub Release
 
 Published at
-<https://github.com/arnur-ainakul2/flutter-2026-Arnur/releases/tag/v1.0.1>
+<https://github.com/arnur-ainakul2/tripbook-flutter-rest-client/releases/tag/v1.0.1>
 with `app-arm64-v8a-release.apk` (17.2 MB, `sha256:12f10629...`) attached:
 
 ```bash

@@ -192,7 +192,7 @@ and About was captured there. The real phone is still the owner action below.
 
 GitHub Release `v1.0.1` is published with the arm64 APK attached:
 
-<https://github.com/arnur-ainakul2/flutter-2026-Arnur/releases/tag/v1.0.1>
+<https://github.com/arnur-ainakul2/tripbook-flutter-rest-client/releases/tag/v1.0.1>
 
 ```bash
 gh release create v1.0.1 \

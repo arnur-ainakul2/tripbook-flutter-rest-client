@@ -18,5 +18,5 @@ releases/
 ```
 
 `v1.0.1` is published at
-<https://github.com/arnur-ainakul2/flutter-2026-Arnur/releases/tag/v1.0.1>
+<https://github.com/arnur-ainakul2/tripbook-flutter-rest-client/releases/tag/v1.0.1>
 with `app-arm64-v8a-release.apk` attached.
