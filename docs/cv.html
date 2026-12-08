@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Arnur Ainakul — CV</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    width: 210mm;
+    min-height: 297mm;
+    padding: 15mm 16mm 13mm;
+    font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    font-size: 10.5pt;
+    line-height: 1.52;
+    color: #1b1b1b;
+  }
+  a { color: #14497a; text-decoration: none; }
+  header { border-bottom: 1.7pt solid #14497a; padding-bottom: 8px; }
+  h1 {
+    margin: 0;
+    font-size: 26pt;
+    line-height: 1.04;
+    letter-spacing: 0.4pt;
+    font-weight: 700;
+  }
+  .role { margin: 4px 0 0; font-size: 10.8pt; color: #444; }
+  .contact { margin: 7px 0 0; font-size: 9.3pt; color: #333; }
+  .contact span + span::before { content: "  ·  "; color: #999; }
+  main {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 0 11mm;
+  }
+  h2 {
+    margin: 17px 0 6px;
+    padding-bottom: 3px;
+    border-bottom: 0.6pt solid #d5d5d5;
+    font-size: 8.9pt;
+    text-transform: uppercase;
+    letter-spacing: 1.1pt;
+    color: #14497a;
+    font-weight: 700;
+  }
+  main > div > h2:first-child { margin-top: 12px; }
+  .entry { margin: 0 0 13px; }
+  .entry-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 10px;
+  }
+  .entry-title { font-weight: 700; font-size: 10.6pt; }
+  .entry-meta { font-size: 8.8pt; color: #666; white-space: nowrap; }
+  .entry p { margin: 3px 0 0; }
+  .entry ul { margin: 4px 0 0; padding-left: 13px; }
+  .entry li { margin: 0 0 3px; }
+  .tags { margin: 4px 0 0; font-size: 8.8pt; color: #555; }
+  .tags a + a::before { content: "  ·  "; color: #aaa; }
+  ul { margin: 3px 0 0; padding-left: 13px; }
+  li { margin: 0 0 3px; }
+  .group-label {
+    margin: 10px 0 2px;
+    font-size: 9.4pt;
+    font-weight: 700;
+    color: #14497a;
+  }
+  .group-label:first-child { margin-top: 5px; }
+  .group-label.learning { color: #6b6b6b; }
+  .plain { margin: 2px 0 0; font-size: 9.4pt; color: #333; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Arnur Ainakul</h1>
+  <p class="role">Flutter developer · Almaty, Kazakhstan</p>
+  <p class="contact">
+    <span><a href="mailto:arnur.ainakul06@gmail.com">arnur.ainakul06@gmail.com</a></span>
+    <span><a href="https://github.com/arnur-ainakul2">github.com/arnur-ainakul2</a></span>
+    <span><a href="https://github.com/arnur-ainakul2/tripbook-flutter-rest-client/releases/tag/lab2-v1.0.1">Tripbook 1.0.1 APK</a></span>
+  </p>
+</header>
+
+<main>
+  <div>
+    <h2>Education</h2>
+    <div class="entry">
+      <div class="entry-head">
+        <span class="entry-title">Kazakh-British Technical University (KBTU)</span>
+        <span class="entry-meta">2026</span>
+      </div>
+      <p>BSc in Computer Science, Almaty. Mobile development coursework in
+        Flutter: REST clients, provider state management, offline storage,
+        widget tests and signed Android releases.</p>
+    </div>
+
+    <h2>Projects</h2>
+
+    <div class="entry">
+      <div class="entry-head">
+        <span class="entry-title">Tripbook — Flutter REST client</span>
+        <span class="entry-meta">2026</span>
+      </div>
+      <ul>
+        <li>Multi-screen client for two public REST APIs: a World Bank country
+          catalogue (296 rows downloaded once, 79 aggregates dropped, 217
+          countries shown) and a user-owned trip collection with real
+          create / read / update / delete on a hosted CRUD service.</li>
+        <li>Nested JSON models with <code>fromJson</code>/<code>toJson</code>,
+          local search and region filter, four UI states on every list, and a
+          file cache in Documents that survives a restart and marks stale
+          data.</li>
+        <li>provider state management, secure token storage, 61 unit and
+          widget tests, layered architecture, and a signed, obfuscated arm64
+          APK attached to a GitHub Release.</li>
+      </ul>
+      <p class="tags">
+        <a href="https://github.com/arnur-ainakul2/tripbook-flutter-rest-client/tree/main/lib/lab-2">Repository</a>
+        <a href="https://github.com/arnur-ainakul2/tripbook-flutter-rest-client/releases/tag/lab2-v1.0.1">Release 1.0.1</a>
+      </p>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <span class="entry-title">Users — multi-screen API client</span>
+        <span class="entry-meta">2026</span>
+      </div>
+      <ul>
+        <li>List and detail screens over a REST API with loading, error, empty
+          and data states, retry, sign-in with the token in secure storage,
+          light and dark themes, and a signed release APK.</li>
+      </ul>
+      <p class="tags">
+        <a href="https://github.com/arnur-ainakul2/tripbook-flutter-rest-client/tree/main/lib/week14/users_api">Repository</a>
+      </p>
+    </div>
+
+    <h2>Coursework</h2>
+    <div class="entry">
+      <p style="margin-top:2px">Responsive layouts with a 600 px grid breakpoint and a
+        tablet view; forms with validators, date pickers and unsaved-changes
+        guards; image picking with runtime permissions; opening links with
+        <code>url_launcher</code>; formatting money and dates with
+        <code>intl</code>.</p>
+    </div>
+  </div>
+
+  <div>
+    <h2>Skills</h2>
+
+    <div class="group-label">Keep — used in a shipped project</div>
+    <ul>
+      <li>Flutter · Dart · Material 3</li>
+      <li>provider: ChangeNotifier, Consumer</li>
+      <li>REST: http, Uri, JSON, status codes</li>
+      <li>shared_preferences (settings)</li>
+      <li>flutter_secure_storage (token)</li>
+      <li>file cache with path_provider</li>
+      <li>unit and widget tests (flutter_test)</li>
+      <li>git, pull requests, GitHub Releases</li>
+      <li>signed release: keystore, apksigner, R8, split-per-abi</li>
+    </ul>
+
+    <div class="group-label learning">Learning</div>
+    <ul>
+      <li>CI with GitHub Actions</li>
+      <li>Riverpod · Bloc</li>
+      <li>GraphQL</li>
+      <li>Kotlin, native Android</li>
+      <li>Firebase · iOS builds</li>
+    </ul>
+
+    <h2>Tooling</h2>
+    <p class="plain">Android Studio · git and GitHub · Gradle ·
+      apksigner · Flutter DevTools</p>
+
+    <h2>Languages</h2>
+    <p class="plain">English — upper-intermediate<br>Russian, Kazakh — native</p>
+  </div>
+</main>
+
+</body>
+</html>
