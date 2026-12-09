@@ -1,0 +1,28 @@
+﻿Keystore: C:\Users\ARnur\keys\upload-keystore.jks
+Alias: upload
+Owner: CN=Arnur Ainakul, OU=Mobile, O=Arnur, L=Almaty, ST=Almaty, C=KZ
+Valid from: Tue Nov 24 21:52:09 QYZT 2026 until: Sat Apr 11 21:52:09 QYZT 2054
+SHA-1:   FD:E1:75:73:BB:53:AA:BF:58:D7:4D:C9:2F:C3:30:18:B8:8E:CA:AD
+SHA-256: 04:37:8F:B2:5B:CD:44:F4:4E:B7:69:34:E6:EA:BB:81:D7:B4:B4:1C:99:1E:06:49:34:52:C4:C3:31:19:1F:E6
+
+Command used for each APK:
+  apksigner verify --print-certs <apk>
+
+Build command:
+  flutter build apk --release --split-per-abi --obfuscate ^
+    --split-debug-info=releases/v1.0.0/symbols ^
+    --dart-define-from-file=env/prod.json
+
+--- spine-1.0.0-arm64-v8a.apk ---
+Signer #1 certificate DN: CN=Arnur Ainakul, OU=Mobile, O=Arnur, L=Almaty, ST=Almaty, C=KZ
+Signer #1 certificate SHA-256 digest: 04378fb25bcd44f44eb76934e6eabb81d7b4b41c991e06493452c4c331191fe6
+Signer #1 certificate SHA-1 digest: fde17573bb53aabf58d74dc92fc33018b88ecaad
+Signer #1 certificate MD5 digest: 7b4ea54ec97f7e77953d477cb3d2a7f6
+SHA-256 of the APK file: BE0D5E3FBD733A75438E99C0D6FE3F89ACD748C89B9BD42CC0730581C3C20DF0
+
+--- spine-1.0.0-armeabi-v7a.apk ---
+Signer #1 certificate DN: CN=Arnur Ainakul, OU=Mobile, O=Arnur, L=Almaty, ST=Almaty, C=KZ
+Signer #1 certificate SHA-256 digest: 04378fb25bcd44f44eb76934e6eabb81d7b4b41c991e06493452c4c331191fe6
+Signer #1 certificate SHA-1 digest: fde17573bb53aabf58d74dc92fc33018b88ecaad
+Signer #1 certificate MD5 digest: 7b4ea54ec97f7e77953d477cb3d2a7f6
+SHA-256 of the APK file: 5A531EAC8AD9E12A27743E05C1DE4DCA7DEDCBDF4E2244ABFD9F518F0DE46085

@@ -1,0 +1,5 @@
+{
+  "BOOKS_HOST": "openlibrary.org",
+  "SHELF_HOST": "api.restful-api.dev",
+  "ENV": "prod"
+}

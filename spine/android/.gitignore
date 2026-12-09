@@ -1,0 +1,16 @@
+/.gradle
+/captures/
+/local.properties
+GeneratedPluginRegistrant.java
+.cxx/
+
+# The wrapper is committed on purpose (the repository root ignores it for the
+# Flutter SDK itself), so a clone builds without downloading it again.
+!/gradlew
+!/gradlew.bat
+!/gradle/wrapper/gradle-wrapper.jar
+
+# Never commit the keystore or its passwords.
+key.properties
+**/*.keystore
+**/*.jks
